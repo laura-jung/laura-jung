@@ -18,9 +18,9 @@ Spring Boot 백엔드를 중심으로, Swift 기반 iOS 개발과 서비스 운�
 
 ## About Me
 
-- 🎓 **Ewha Womans University**
+- 🎓 **Ewha Womans University** 이화여자대학교 엘텍공과대학 소프트웨어학부 컴퓨터공학과 재학
 - 🌱 **Java · Spring Boot** 기반의 백엔드 개발을 중심으로 성장하고 있습니다.
-- 🍎 **UIKit · SwiftUI**로 실제 사용자 흐름을 구현한 경험이 있습니다.
+- 🍎 **UIKit · SwiftUI**로 iOS 앱 개발을 진행해본 경험이 있습니다. 
 - 🧩 인증, 비동기 처리, 외부 API 연동부터 배포·모니터링까지 서비스의 전체 흐름에 관심이 많습니다.
 
 ## Experience
@@ -37,17 +37,17 @@ Spring Boot 백엔드를 중심으로, Swift 기반 iOS 개발과 서비스 운�
 
 | Project | What I did | Tech |
 |:--|:--|:--|
+| **[Weevo](https://github.com/EFUB-SWS-Rudolph/Weevo_BE)**<br/>이화인의 재능과 경험을 연결하는 교류 플랫폼 | **Backend Developer**<br/>추가 회원가입, 사용자 목록·상세 조회 API 구현 | `Spring Boot` `Spring Security` `JWT` `MySQL` |
 | **[Totori](https://github.com/Team-CtrlS/Totori_BE)**<br/>난독·읽기 어려움이 있는 아동을 위한 맞춤형 동화 학습 서비스 | **Backend · iOS**<br/>이미지·TTS 외부 API 비동기 처리, S3, 배지·낭독 완료 API, iOS 네트워크 기반 및 동화 생성·낭독·퀴즈 흐름 구현 | `Spring Boot` `SwiftUI` `MySQL` `Redis` `AWS S3` |
 | **[Kiero](https://github.com/Team-Kiero/Kiero-iOS)**<br/>아이의 일정 관리와 자기주도 습관 형성을 돕는 성장 플랫폼 | **iOS Developer**<br/>SSE 알림, FCM, 금화 미션, 소원의 우물, 로그아웃 기능 및 API 연동 | `Swift` `UIKit` `MVVM` `Combine` `SSE` |
 | **[Timo](https://github.com/Team-Timo/Timo-Server)**<br/>AI 피드백을 제공하는 타임박싱 기반 할 일 관리 서비스 | **Backend Leader**<br/>Todo·Timer·Focus 도메인, CI/CD, Blue/Green 무중단 배포, Prometheus·Grafana 모니터링 | `Spring Boot` `MySQL` `Redis` `Docker` `AWS` |
-| **[Weevo](https://github.com/EFUB-SWS-Rudolph/Weevo_BE)**<br/>이화인의 재능과 경험을 연결하는 교류 플랫폼 | **Backend Developer**<br/>추가 회원가입, 사용자 목록·상세 조회 API 구현 | `Spring Boot` `Spring Security` `JWT` `MySQL` |
 
 <details>
 <summary><b>📚 Project Archive — 활동별 전체 보기</b></summary>
 
 ### Codeit Boost
 
-- 🏆 **[Trip Going](https://github.com/ewha-team-2/Frontend)** — 여행 일정 계획 서비스, Codeit Boost 이화 교내 해커톤 1위. 리뷰·내비게이션 UI와 Figma 작업을 담당했습니다.
+- 🏆 **[Trip Going](https://github.com/ewha-team-2/Frontend)** — 여행 일정 계획 서비스, Codeit Boost 이화 교내 해커톤 1위.
 
 ### EFUB
 
@@ -56,25 +56,22 @@ Spring Boot 백엔드를 중심으로, Swift 기반 iOS 개발과 서비스 운�
 
 ### SOPT
 
-- **[Kiero](https://github.com/Team-Kiero/Kiero-iOS)** — SOPT 37기 장기 프로젝트 iOS 개발입니다.
-- **[Timo](https://github.com/Team-Timo/Timo-Server)** — SOPT 38기 장기 프로젝트 백엔드 리드입니다.
-- **[UNIQLO](https://github.com/SOPT-all/37-COLLABORATION-iOS-UNIQLO)** — SOPT 37기 합동 세미나. 상품 목록 UI와 카테고리별 상품·스타일 힌트 API를 연결했습니다.
-- **[SUNTA](https://github.com/SOPT-all/37-SOPKATHON-iOS-iOS2)** — 호주 야외 활동자를 위한 UV 관리 앱. 홈 화면을 구현했습니다.
-- **[LINKAREER](https://github.com/SOPT-all/38-COLLABORATION-SERVER-LINKAREER)** — SOPT 38기 합동 세미나. 공고 상세, 합격 후기, 게시글 조회 API를 구현했습니다.
-- **[38th SOPKATHON](https://github.com/SOPT-all/38-SOPKATHON-SERVER-iOS1)** — 목표 생성·목록 조회 API와 핵심 엔티티를 구현했습니다.
-- **[37th iOS](https://github.com/37-dive-sopt-ios/JungYunA-assignment)** · **[38th Server](https://github.com/38-lets-sopt-server/yoona.jung)** — 파트 세미나 실습 및 과제입니다.
+- 🏆 **[Kiero](https://github.com/Team-Kiero/Kiero-iOS)** — 아이의 일정 관리와 자기주도 습관 형성을 돕는 성장 플랫폼, SOPT 37기 APPJAM 앱부분 대상 수상. 
+- **[UNIQLO](https://github.com/SOPT-all/37-COLLABORATION-iOS-UNIQLO)** — SOPT 37기 합동 세미나. UNIQLO 리디자인
+- 🏆 **[SUNTA](https://github.com/SOPT-all/37-SOPKATHON-iOS-iOS2)** — 호주 야외 활동자를 위한 UV 관리 앱. SOPT 37기 SOPKATHON 인기상 수상
+- **[LINKAREER](https://github.com/SOPT-all/38-COLLABORATION-SERVER-LINKAREER)** — SOPT 38기 합동 세미나. LINKAREER 리디자인
+- **[38th SOPKATHON](https://github.com/SOPT-all/38-SOPKATHON-SERVER-iOS1)** — 할일을 미루는 사람들을 위한 미룬일 장례식.
+- **[Timo](https://github.com/Team-Timo/Timo-Server)** — AI 피드백을 제공하는 타임박싱 기반 할 일 관리 서비스
 
 ### Graduation Project
 
 - **Totori** — Ewha Womans University 캡스톤디자인과창업프로젝트
   - **[Backend](https://github.com/Team-CtrlS/Totori_BE)** — Spring Boot 중앙 API 및 데이터 서버
   - **[iOS](https://github.com/Team-CtrlS/Totori_FE)** — SwiftUI 기반 학습 앱
-  - **[AI](https://github.com/Team-CtrlS/Totori_AI)** — 음성 분석과 맞춤 동화·퀴즈 생성 서버
 
 ### Contest & Other Team Projects
 
 - **[JJIN](https://github.com/Team-JJIN/JJIN-BE)** — 여행 취향 기반 미션과 인증 피드를 제공하는 서비스의 백엔드를 개발하고 있습니다.
-- **[Ewha Market](https://github.com/OSP-team-8/EwhaMarket)** — Flask·Firebase 기반 중고 거래 서비스. 팀장으로 상품 등록·조회와 북마크 기능을 담당했습니다.
 
 </details>
 
